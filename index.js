@@ -4,3 +4,6 @@ const name ="Kanak Karn"
 function getName(name){
     return name;
 }
+function getRoll(){
+    return 'roll number';
+}
